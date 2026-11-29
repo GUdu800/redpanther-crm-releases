@@ -1,0 +1,11 @@
+{
+    "version": "4.0.3",
+    "build": 61,
+    "build_number": 61,
+    "apk_url": "https://github.com/GUdu800/redpanther-crm-releases/releases/download/v4.0.3/RedPanther-CRM.apk",
+    "download_url": "https://github.com/GUdu800/redpanther-crm-releases/releases/download/v4.0.3/RedPanther-CRM.apk",
+    "size_bytes": 62015993,
+    "released_at": "2026-11-06T13:35:00+05:30",
+    "release_notes": "v4.0.3 (Build 61): Chat me ab bare domain links (jaise Suta.in, amazon.co.in) bhi clickable hyperlink banenge + Open link chip, AI ab bare domain ko reference website samajh kar surf karega, version sync fix.",
+    "sha256": "7c40f2863064c207e7341d1774ac99ef789748b26c4b8079379f4cbe809eb2cb"
+}

@@ -1,0 +1,11 @@
+{
+    "version": "4.0.3",
+    "build": 61,
+    "build_number": 61,
+    "apk_url": "https://github.com/GUdu800/redpanther-crm-releases/releases/download/v4.0.3/RedPanther-CRM.apk",
+    "download_url": "https://github.com/GUdu800/redpanther-crm-releases/releases/download/v4.0.3/RedPanther-CRM.apk",
+    "size_bytes": 62015993,
+    "sha256": "7c40f2863064c207e7341d1774ac99ef789748b26c4b8079379f4cbe809eb2cb",
+    "force_update": false,
+    "release_notes": "v4.0.3 (Build 61): Fast GitHub Global CDN OTA delivery, bare domain clickable links, and multi-tenant AI Memory Studio."
+}
