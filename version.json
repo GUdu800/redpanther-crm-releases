@@ -1,11 +1,11 @@
 {
-    "version": "4.0.3",
-    "build": 61,
-    "build_number": 61,
-    "apk_url": "https://github.com/GUdu800/redpanther-crm-releases/releases/download/v4.0.3/RedPanther-CRM.apk",
-    "download_url": "https://github.com/GUdu800/redpanther-crm-releases/releases/download/v4.0.3/RedPanther-CRM.apk",
-    "size_bytes": 62015993,
-    "released_at": "2026-11-06T13:35:00+05:30",
-    "release_notes": "v4.0.3 (Build 61): Chat me ab bare domain links (jaise Suta.in, amazon.co.in) bhi clickable hyperlink banenge + Open link chip, AI ab bare domain ko reference website samajh kar surf karega, version sync fix.",
-    "sha256": "7c40f2863064c207e7341d1774ac99ef789748b26c4b8079379f4cbe809eb2cb"
+    "version": "4.0.5",
+    "build": 63,
+    "build_number": 63,
+    "apk_url": "https://github.com/GUdu800/redpanther-crm-releases/releases/download/v4.0.5/RedPanther-CRM.apk",
+    "download_url": "https://github.com/GUdu800/redpanther-crm-releases/releases/download/v4.0.5/RedPanther-CRM.apk",
+    "size_bytes": 62376693,
+    "released_at": "2026-11-30T00:32:00+05:30",
+    "release_notes": "v4.0.5 (Build 63): 7-Day Free Trial, hard Android workspace lockout screen after trial/plan expiry (HTTP 402 renewal flow), and daily + monthly AI token & request usage limits.",
+    "sha256": "048b6a7aeb698a28087d840f22b4fbd99a98d14486905d9613b952ed9ba34a33"
 }
